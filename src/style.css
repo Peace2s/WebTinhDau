@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+:root {
+  --font-size: 16px;
+  --background: #1a2318;
+  --foreground: #f2ece4;
+  --card: #22301f;
+  --card-foreground: #f2ece4;
+  --popover: #22301f;
+  --popover-foreground: #f2ece4;
+  --primary: #c9a96e;
+  --primary-foreground: #1a2318;
+  --secondary: #2e4029;
+  --secondary-foreground: #f2ece4;
+  --muted: #253321;
+  --muted-foreground: #a89b87;
+  --accent: #c9a96e;
+  --accent-foreground: #1a2318;
+  --destructive: #c0392b;
+  --destructive-foreground: #f2ece4;
+  --border: rgba(201, 169, 110, 0.18);
+  --input: transparent;
+  --input-background: #2e4029;
+  --switch-background: #3d5436;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #c9a96e;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'DM Sans', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+}
