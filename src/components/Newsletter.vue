@@ -31,10 +31,10 @@
         />
         <button
           type="submit"
-          class="p-3 rounded-full transition-all duration-200 submit-btn"
+          class="w-11 h-11 flex items-center justify-center flex-shrink-0 rounded-full transition-all duration-200 submit-btn"
           style="background: var(--primary); color: var(--primary-foreground);"
         >
-          <el-icon :size="18"><i-lucide-send /></el-icon>
+          <el-icon :size="18" class="ml-0.5"><i-lucide-send /></el-icon>
         </button>
       </form>
     </div>
